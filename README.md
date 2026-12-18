@@ -19,13 +19,11 @@ A localization toolkit collection for **Google Antigravity** on macOS & Linux.
 
 *(Additional language kits will be added here in the future.)*
 
----
 
 ## Usage
 
 Refer to the `README.md` inside each language directory for setup and update instructions.
 
----
 
 ## Credits & Upstream
 
