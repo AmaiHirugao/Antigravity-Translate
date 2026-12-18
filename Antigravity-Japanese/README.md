@@ -7,7 +7,6 @@ Google Antigravity 向け 日本語化ツールキット（macOS / Linux）
 
 </div>
 
----
 
 ## 主な機能
 
