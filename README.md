@@ -26,6 +26,7 @@ Refer to the `README.md` inside each language directory for setup and update ins
 ## Guide to dynamic approach
 
 Dynamic approach never breaks OS signature, this approach injects passively by Chrome DevTools Protocol(CDP) and demons.
+
 if you want to more less manual operation, here. [antigravity-langpack](https://github.com/CHANPAJN/antigravity-langpack)
 
 ## Credits & Upstream
