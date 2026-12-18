@@ -1,6 +1,6 @@
 # Antigravity Translate　(Mac OS/Linux)
 
-A macOS localization toolkit collection for the **Google Antigravity** desktop client.
+A localization toolkit collection for the **Google Antigravity** desktop client.
 
 ## Overview
 
