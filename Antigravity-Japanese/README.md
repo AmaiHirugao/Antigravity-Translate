@@ -1,6 +1,27 @@
-# Antigravity 日本語化ツールキット (macOS / Linux)
+<div align="center">
 
-Google Antigravity デスクトップクライアント（macOS / Linux）の UI を日本語化し、日本語での開発インタラクションルールを提供するツールキットです。
+# Antigravity-Japanese
+
+<p>
+  <b>✨ Google Antigravity デスクトップクライアント向け 日本語化ツールキット（macOS / Linux）</b><br />
+  UI 日本語化パッチ・日本語エージェントプラグイン・Homebrew 連携ワンコマンド更新をひとつのキットに統合。
+</p>
+
+メニュー、設定画面、エージェント管理パネルを自然な日本語へローカライズしつつ、コードエディタやターミナル出力はしっかり保護します。
+
+<p>
+  <a href="../README.md">English (Global)</a> ·
+  <b>日本語</b>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Locale-ja%20(%E6%97%A5%E6%9C%AC%E8%AA%9E)-ec4899?style=flat-square&labelColor=1f2937" alt="Locale: ja" />
+  <img src="https://img.shields.io/badge/Platform-macOS%20%C2%B7%20Linux-10b981?style=flat-square&labelColor=1f2937" alt="Platform: macOS · Linux" />
+  <img src="https://img.shields.io/badge/Update-commands%2Fupdate.sh-f59e0b?style=flat-square&labelColor=1f2937" alt="Update: commands/update.sh" />
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-0ea5e9?style=flat-square&labelColor=1f2937" alt="License: MIT" /></a>
+</p>
+
+</div>
 
 ---
 
