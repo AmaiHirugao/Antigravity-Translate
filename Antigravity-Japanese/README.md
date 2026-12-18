@@ -4,10 +4,6 @@
 
 Google Antigravity 向け 日本語化ツールキット（macOS / Linux）
 
-<p>
-  <a href="../README.md">English</a> ·
-  <b>日本語</b>
-</p>
 
 </div>
 
