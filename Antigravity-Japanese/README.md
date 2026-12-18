@@ -55,23 +55,19 @@ bash commands/uninstall.sh
 | `node cli.js status` | クライアントの稼働状況とパッチ適用状態を確認 |
 | `node cli.js launch` | パッチ状態を確認してから Antigravity を起動 |
 
----
 
 ## 開発・テスト
 
 ```bash
 
----
 
 # 依存関係のインストール
 npm install
 
----
 
 # 辞書ファイルの再ビルド（dict/src/ 編集後）
 npm run build:dict
 
----
 
 # 自動回帰テストの実行
 npm test
