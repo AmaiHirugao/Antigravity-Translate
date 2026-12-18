@@ -19,10 +19,14 @@ Google Antigravity 向け 日本語化ツールキット（macOS / Linux）
 
 操作はすべて `commands/` フォルダ内のスクリプトから実行できます（実行前に Antigravity を完全に終了してください）。
 
+---
+
 ### 1. 初回インストール
 ```bash
 bash commands/install.sh
 ```
+
+---
 
 ### 2. バージョンアップ（整合性問題対応）
 macOS では日本語化パッチにより電子署名（ハッシュ値）が変更されるため、アプリ内の自動アップデートは利用できません。
@@ -33,11 +37,14 @@ bash commands/update.sh
 ```
 > ※ macOS の場合は Homebrew（`antigravity` Cask）を利用して自動で最新版に上書きしたあと、パッチを再適用します。
 
+---
+
 ### 3. アンインストール（元の英語版へ復元）
 ```bash
 bash commands/uninstall.sh
 ```
 
+---
 
 ## CLI コマンド一覧
 
@@ -50,15 +57,23 @@ bash commands/uninstall.sh
 | `node cli.js status` | クライアントの稼働状況とパッチ適用状態を確認 |
 | `node cli.js launch` | パッチ状態を確認してから Antigravity を起動 |
 
+---
 
 ## 開発・テスト
 
 ```bash
+
+---
+
 # 依存関係のインストール
 npm install
 
+---
+
 # 辞書ファイルの再ビルド（dict/src/ 編集後）
 npm run build:dict
+
+---
 
 # 自動回帰テストの実行
 npm test
