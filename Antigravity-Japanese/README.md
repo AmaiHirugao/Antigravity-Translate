@@ -13,7 +13,6 @@ Google Antigravity 向け 日本語化ツールキット（macOS / Linux）
 - **UI 日本語化パッチ**: メニュー、設定画面、エージェント管理、各種パネルを自然な日本語にローカライズします（コードエディタやターミナル出力は保護されます）。
 - **日本語エージェントプラグイン (`Translator`)**: 日本語での応答・コメント規約や診断スキルを提供します。
 
----
 
 ## クイックスタート（macOS / Linux）
 
@@ -38,7 +37,6 @@ bash commands/update.sh
 bash commands/uninstall.sh
 ```
 
----
 
 ## CLI コマンド一覧
 
@@ -51,7 +49,6 @@ bash commands/uninstall.sh
 | `node cli.js status` | クライアントの稼働状況とパッチ適用状態を確認 |
 | `node cli.js launch` | パッチ状態を確認してから Antigravity を起動 |
 
----
 
 ## 開発・テスト
 
