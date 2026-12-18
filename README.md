@@ -1,10 +1,32 @@
-# Antigravity Translate　(macOS/Linux)
+<div align="center">
 
-A localization toolkit collection for the **Google Antigravity** desktop client.
+# Antigravity Translate
 
-## Overview
+<p>
+  <b>✨ Community-maintained localization toolkit collection for Google Antigravity on macOS &amp; Linux.</b><br />
+  Modular language kits combining UI runtime localization (<code>app.asar</code> injection), companion agent rules &amp; skills, and streamlined update workflows.
+</p>
 
-This repository provides community-maintained localization kits and agent interaction plugins for running Google Antigravity in multiple languages on macOS. Each language kit is organized in its own directory and includes UI localization patches (`app.asar` runtime injection) along with companion agent rules and skills.
+Each language kit lives in its own dedicated directory so new locales can be added and maintained independently — bringing native-language UI, settings, agent panels, and diagnostics to **Google Antigravity** desktop clients without touching your code editor or terminal outputs.
+
+<sub>Google Antigravity Localization Collection · macOS &amp; Linux · Modular Multi-Locale Architecture</sub>
+
+<p>
+  <b>English (Global)</b> ·
+  <a href="./Antigravity-Japanese/README.md">日本語 (Antigravity-Japanese)</a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Platform-macOS%20%C2%B7%20Linux-10b981?style=flat-square&labelColor=1f2937" alt="Platform: macOS · Linux" />
+  <img src="https://img.shields.io/badge/Antigravity-Desktop%202.x-3b82f6?style=flat-square&labelColor=1f2937" alt="Antigravity Desktop 2.x" />
+  <img src="https://img.shields.io/badge/Update%20Flow-One--Command%20Sync-f59e0b?style=flat-square&labelColor=1f2937" alt="Update Flow: One-Command Sync" />
+  <img src="https://img.shields.io/badge/Language%20Kits-ja%20%2B%20More%20Coming-8b5cf6?style=flat-square&labelColor=1f2937" alt="Language Kits" />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-0ea5e9?style=flat-square&labelColor=1f2937" alt="License: MIT" /></a>
+</p>
+
+</div>
+
+---
 
 ## Available Language Kits
 
